@@ -1,0 +1,65 @@
+Electrical Engineering Student @ HM München · Rust & ML Enthusiast
+📍 Munich, Germany · 📧 sheremetvladislav@gmail.com · 🐙 github.com/dkflRus
+ 
+---
+ 
+👋 About Me
+ 
+I'm a first-year Electrical Engineering and Information Technology student at Munich University of Applied Sciences (Hochschule München), passionate about building intelligent, user‑centric software. I moved to Germany at 16, completed the Studienkolleg with a focus on engineering sciences, and am now combining my engineering background with deep interests in Rust, machine learning, and software architecture.
+ 
+I'm applying to TUM Asia to broaden my horizons in an international environment and work on cutting‑edge topics at the intersection of engineering and AI. My GitHub showcases two main projects that reflect these interests.
+ 
+---
+ 
+🔭 Featured Projects
+ 
+REA – Render, Extension, App (Rust)
+ 
+A modular framework for building custom time‑planning applications. Users compose independent Apps (modify schedules), Extensions (provide external data), and Renders (output results) in any order – the core ensures safety and extensibility.
+✅ Achievements: Designed the architecture, implemented core traits, built a default GUI with egui, and created a JSON‑based pipeline configurator. The project demonstrates my ability to build clean, extensible systems in Rust.
+ 
+CarML – Predictive Maintenance with White‑box AI (Python)
+ 
+A machine learning system that predicts vehicle repair dates and explains the reasons behind them (e.g., “brake pads will need replacement in 3 months due to aggressive braking”). Uses scikit‑learn (decision trees/random forests) and integrates with the REA planner to generate optimal maintenance schedules, minimising downtime.
+✅ Achievements: Built the full data pipeline (cleaning, feature engineering), trained models with hyperparameter tuning (optuna), and created an interactive dashboard for fleet health monitoring.
+ 
+shortest – Clustering & Pathfinding GUI (Python)
+ 
+An early experiment in visualising clustering algorithms and shortest‑path calculations with a simple GUI. Demonstrates my foundational skills in algorithm implementation and user interaction.
+ 
+---
+ 
+🛠️ Technical Skills
+ 
+Category Technologies
+Languages Rust (advanced), Python (pandas, numpy, scikit‑learn, PyTorch basics), C/C++ (basic)
+Frameworks egui, Rocket (Rust basics), Jupyter
+Tools Git, Linux, SQLite
+Concepts Software architecture, modular design, white‑box ML, data visualisation, embedded systems (basic)
+ 
+---
+ 
+📚 Education
+ 
+Period Institution Programme
+Mar 2026 – present Hochschule München B.Eng. Electrical Engineering and Information Technology
+2024 – 2026 Studienkolleg München Preparatory course for engineering (FSP: Math 2, Physics 2, Chem 3, German 4)
+2023 – 2024 Language school, Munich Intensive German courses (B2 certificate)
+2014 – 2023 Secondary school, Moscow Full secondary education (Russian Abitur equivalent)
+ 
+Languages:
+ 
+· Russian (native)
+· English (fluent, C1 – IELTS)
+· German (C1 – Goethe certificate)
+· Chinese (HSK3)
+· Arabic (A1)
+ 
+---
+ 
+📫 Let's Connect
+ 
+I'm always open to discussing projects, collaboration, or opportunities. Feel free to reach out!
+ 
+· Email: sheremetvladislav@gmail.com
+· GitHub: github.com/dkflRus
