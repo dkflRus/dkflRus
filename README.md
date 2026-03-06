@@ -57,7 +57,7 @@ Languages:
  
 · Russian (native)
 · English (fluent, C1 – IELTS)
-· German (C1 – Goethe certificate)
+· German (C1 – TestDaF)
 · Chinese (HSK3)
 · Arabic (A1)
  
