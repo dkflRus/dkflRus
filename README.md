@@ -8,6 +8,12 @@ Electrical Engineering Student @ HM München · Rust & ML Enthusiast
 I'm a first-year Electrical Engineering and Information Technology student at Munich University of Applied Sciences (Hochschule München), passionate about building intelligent, user‑centric software. I moved to Germany at 16, completed the Studienkolleg with a focus on engineering sciences, and am now combining my engineering background with deep interests in Rust, machine learning, and software architecture.
  
 I'm applying to TUM Asia to broaden my horizons in an international environment and work on cutting‑edge topics at the intersection of engineering and AI. My GitHub showcases two main projects that reflect these interests.
+
+---
+
+Early Achievements in Robotics
+
+My passion for technology and engineering began early – at the age of five, I started building and programming with LEGO Mindstorms. What began as a playful hobby soon turned into a serious pursuit: at 11, I participated in the All‑Russian Robotics Festival "RoboFest" and became a laureate. Two years later, at 13, I returned to the competition and won first place with a line‑following robot that could navigate a winding path while manipulating small figures. This early hands‑on experience taught me not only programming and mechanical design, but also persistence and creative problem‑solving – skills that have stayed with me ever since and laid the foundation for my later projects in software engineering and artificial intelligence.
  
 ---
  
@@ -61,5 +67,5 @@ Languages:
  
 I'm always open to discussing projects, collaboration, or opportunities. Feel free to reach out!
  
-· Email: sheremetvladislav@gmail.com
-· GitHub: github.com/dkflRus
+- Email: sheremetvladislav@gmail.com
+- GitHub: github.com/dkflRus
